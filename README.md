@@ -1,13 +1,16 @@
-# Multiprogramming Simulation
+# State Diagram
 
 © 2025 Great River Learning. All rights reserved. Created by Nuguri.
 
 This software is proprietary. No permission is granted to use, copy, modify, or distribute this software without explicit written permission from the copyright holder.
 
+
+
+
+
 ## Live Demo
 
 View the live simulation: https://grl-code-collective.github.io//holdener-state-diagram
 
-## About
+## 
 
-Interactive visualization of multiprogramming concepts with CPU activity charts.
