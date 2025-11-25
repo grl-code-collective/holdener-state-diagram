@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/holdener-state-diagram/static/css/main.cb690b69.css",
+    "main.js": "/holdener-state-diagram/static/js/main.09db7787.js",
+    "static/js/488.5ac576c0.chunk.js": "/holdener-state-diagram/static/js/488.5ac576c0.chunk.js",
+    "index.html": "/holdener-state-diagram/index.html",
+    "main.cb690b69.css.map": "/holdener-state-diagram/static/css/main.cb690b69.css.map",
+    "main.09db7787.js.map": "/holdener-state-diagram/static/js/main.09db7787.js.map",
+    "488.5ac576c0.chunk.js.map": "/holdener-state-diagram/static/js/488.5ac576c0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cb690b69.css",
+    "static/js/main.09db7787.js"
+  ]
+}
